@@ -3,7 +3,7 @@ import matplotlib.pyplot as plt
 import matplotlib.animation as animation
 
 # 1. 定义宇宙的大小
-N = 500
+N = 50
 ON = 255
 OFF = 0
 vals = [ON, OFF]
